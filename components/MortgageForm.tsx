@@ -94,8 +94,8 @@ export default function MortgageForm({
           <label htmlFor="amount" className="font-medium text-[#4D6E7E]">
             Mortgage Amount
           </label>
-          <div className={`flex items-center mt-2 border rounded-lg overflow-hidden ${errors.mortgageAmount ? "border-red-600" : "border-[#D7DA2F]"}`}>
-            <span className={`px-4 py-3 font-semibold text-blue-950 ${errors.mortgageAmount ? "bg-red-600 text-white" : "bg-[#D7DA2F]"}`}>£</span>
+          <div className={`flex items-center mt-2 border rounded-lg overflow-hidden ${errors.mortgageAmount ? "border-red-600" : "border-[#4D6E7E] hover:border-[#D7DA2F]"}`}>
+            <span className={`px-4 py-3 font-semibold text-blue-950 ${errors.mortgageAmount ? "bg-red-600 text-white" : "bg-[#E2F3FD] hover:bg-[#D7DA2F]"}`}>£</span>
             <input
                 type="text"
                 inputMode="numeric"
