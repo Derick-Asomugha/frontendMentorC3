@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+ Frontend Mentor - Mortgage repayment calculator solution
 
-## Getting Started
+This is a solution to the [Mortgage repayment calculator challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/mortgage-repayment-calculator-Galx1LXK73). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
 
-First, run the development server:
+## Table of contents
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Continued development](#continued-development)
+  - [Useful resources](#useful-resources)
+- [Author](#author)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Overview
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### The challenge
 
-## Learn More
+Users should be able to:
 
-To learn more about Next.js, take a look at the following resources:
+- Input mortgage information and see monthly repayment and total repayment amounts after submitting the form
+- See form validation messages if any field is incomplete
+- Complete the form only using their keyboard
+- View the optimal layout for the interface depending on their device's screen size
+- See hover and focus states for all interactive elements on the page
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Screenshot
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+![](./screenshot.png)
 
-## Deploy on Vercel
+_Add a screenshot of your solution here._
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Links
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Solution URL: [Add solution URL here]
+- Live Site URL: [Add live site URL here]
+
+---
+
+## My process
+
+### Built with
+
+- Semantic HTML5
+- Tailwind CSS
+- Flexbox
+- Mobile-first workflow
+- React (useState, components)
+- Next.js (App Router)
+- TypeScript
+- Frontend Mentor design system
+
+---
+
+### What I learned
+
+While building this project, I strengthened my understanding of:
+
+- Controlled form inputs in React
+- Managing multiple form validation states
+- Formatting user input dynamically (e.g. currency formatting)
+- Lifting state up between components
+- Conditional rendering based on application state
+- Building reusable UI components in Next.js
+- Styling complex layouts using Tailwind CSS
+
+Example of dynamic formatting used in the project:
+
+```js
+const formattedAmount = mortgageAmount
+  ? Number(mortgageAmount).toLocaleString()
+  : "";
+I also improved my ability to structure React components cleanly and separate concerns between logic and presentation.
+
+Continued development
+In future projects, I want to:
+
+Improve my handling of complex form validation
+
+Add animations using Framer Motion
+
+Improve accessibility (ARIA labels, better keyboard navigation)
+
+Optimize performance in Next.js applications
+
+Explore better global state management patterns
+
+Useful resources
+React Documentation – Helped me understand controlled components and hooks clearly
+
+Next.js Documentation – For routing, image optimization, and project structure
+
+Tailwind CSS Docs – For rapid UI styling and responsive design
+
+Frontend Mentor – For real-world project practice
+
+Author
+Name – Derick Asomugha
+
+Frontend Mentor – @Derick-Asomugha
+
+Twitter – @Nnamdiderek
+
+GitHub – https://github.com/Derick-Asomugha
+
