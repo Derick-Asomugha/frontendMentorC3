@@ -33,14 +33,7 @@ Users should be able to:
 
 ![](./screenshot.png)
 
-_Add a screenshot of your solution here._
 
-### Links
-
-- Solution URL: [Add solution URL here]
-- Live Site URL: [Add live site URL here]
-
----
 
 ## My process
 
